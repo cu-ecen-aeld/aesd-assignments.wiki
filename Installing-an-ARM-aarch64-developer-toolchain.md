@@ -1,0 +1,15 @@
+# Overview
+
+This page discusses how to install an ARM prebuilt cross compile toolchain on Linux.
+
+# Steps
+
+1. Go to https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-a/downloads 
+2. Find the latest download link for `AArch64 GNU/Linux target (aarch64-none-linux-gnu)`
+ * Latest tested is AArch64 10.2-2020.11-x86_64
+3. Follow the Installation Instructions in the `README` file linked from the downloads page to extract.
+4. To avoid the need to edit your path, add the path to your `~/.bashrc`, for instance:
+```
+export PATH=$PATH:/path/to/install/gcc-arm-10.2-2020.11-x86_64-aarch64-none-linux-gnu/bin
+```
+Where `/path/to/install` is the location where you extracted the zip file
