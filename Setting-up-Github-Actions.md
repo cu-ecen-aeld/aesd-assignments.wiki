@@ -11,7 +11,7 @@ To re-use a previously configured runner from a previous assignment you can remo
 
 # Using an SSH key with your runner
 
-Assignments which use buildroot or yocto (assignments 4 and later) require a github secret to access your assignment 3 and earlier repository.  This configuration must be set on *each repository containing buildroot or yocto source*, in other words you must set in the repository you create for each buildroot or yocto based assignment.
+Assignments which use buildroot or yocto (assignments 4 and later) require a github secret to access your assignment 3 and earlier repository.  This configuration must be set on *each repository containing buildroot or yocto source*.  In other words, you must set this secret in the repository you create for each buildroot or yocto based assignment.
 
 1. Generate an SSH key with with empty passphrase using [these instructions](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).  Tip: use a name like “aeld_id_rsa_nopassword” when creating.
 2. Add to your account using instructions [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
