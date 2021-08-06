@@ -23,5 +23,8 @@ Assignments which use buildroot or yocto (assignments 4 and later) require a git
 When successfully configured, you should see a green checkbox indicating a successful check for the assignment automated tests.
 ![image](https://user-images.githubusercontent.com/227565/128455866-c6f50bdd-b4a6-4cb2-93ac-acd948051f5e.png)
 
-Browsing the "Actions" tab should show a successful result for `unit-test` and/or `full-test` scripts on the most recent commit, matching the result you see when running from your host build system.
+Browsing the "Actions" tab should show a successful result for the most recent commit
+![image](https://user-images.githubusercontent.com/227565/128456235-330c2574-d1cd-4145-9829-8f2c62bafcb9.png)
+
+Clicking on the most recent action and viewing the job logs for `unit-test` and/or `full-test` scripts should show the same result you see when running these scripts from your host build system, with all tests passing.
 ![image](https://user-images.githubusercontent.com/227565/128456033-8b401f23-770e-4821-916c-afa7944fed2e.png)
