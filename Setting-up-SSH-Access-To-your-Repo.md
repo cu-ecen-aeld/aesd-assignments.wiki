@@ -9,4 +9,4 @@ See the instructions at https://docs.github.com/en/github/authenticating-to-gith
 
 # Troubleshooting
 
-To test whether you are using SSH keys for access instead of HTTPS and personal access tokens, you can use `git remote get-url origin`.  If the response starts with `https://` you are using https instead of SSH to access your repository.  To fix this, use `git remote set-url origin <ssh url>` where `<ssh url>` is available in the SSH tab from the clone display dialog of your repository.
+To test whether you are using SSH keys for access instead of HTTPS and personal access tokens, you can use `git remote get-url origin`.  If the response starts with `https://` you are using https instead of SSH to access your repository.  To fix this, use `git remote set-url origin <ssh url>` where `<ssh url>` is available in the SSH tab from the clone display dialog of your repository.  See instructions in https://docs.github.com/en/get-started/getting-started-with-git/managing-remote-repositories#switching-remote-urls-from-ssh-to-https
