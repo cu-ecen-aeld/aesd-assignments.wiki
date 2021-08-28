@@ -2,7 +2,7 @@ While it's possible to clone a repository with HTTPS URLs and use Personal Acces
 
 See the instructions at https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh to setup SSH access.  The basic steps are:
  * Generate an SSH key pair
- * Add the public SSH key to your profile.
+ * Add the public SSH key to your Github profile.
  * Use the SSH URL (not the HTTPS URL) to clone or otherwise push/pull to/from your repository.
 
 ![image](https://user-images.githubusercontent.com/227565/131224283-e0f609bb-d5ae-4ee4-8c9e-e0140cdc3f03.png)
