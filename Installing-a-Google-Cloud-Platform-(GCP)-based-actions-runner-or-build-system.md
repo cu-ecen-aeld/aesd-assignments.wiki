@@ -1,0 +1,77 @@
+# Overview
+
+If your host machine isn't powerful enough for builds (especially Yocto builds) you may consider using a virtual machine in the cloud instead.  Cloud virtual machine instances are flexible enough to scale up/down in CPU for faster build times and can be turned off when not in use to limit spend.
+
+This document assumes you are using [Google Compute Engine](https://cloud.google.com/compute) to setup your Virtual machine.  You could use other hosting services like AWS Compute instaead as well, however Google Cloud has graciously sponsored free credits for students for this course (AWS has not).  
+
+Assuming you use [Google Compute Engine](https://cloud.google.com/compute), follow instructions there to create an account on Google Cloud.  If you haven't created an account yet, you should get $300 in free cloud credit when creating, which should be plenty to complete the course.  If you are an on-campus student in the ECEN-5713 course and you run out of cloud credit please email Dan and the Student Assistants for a limited amount of $50 vouchers usable for cloud credit.
+
+# Creating Virtual Machine in Google Compute
+
+See the instructions at https://cloud.google.com/compute/docs/quickstart-linux with the following modifications or additional instructions:
+1. Select the version of Ubuntu referenced in the assignment 1 setup documentation
+2. Allow HTTPS and HTTP traffic in the "Firewall" section.
+3. Select a name like "aesd-build-machine" (doesn't matter what you use, but I'll reference this in further instructions)
+4. For "Machine type" I suggest `c2-standard-8`, with 8 virtual CPUs and 32GB of Memory. When combined with an SSD build disk (see next section) this machine can perform a typical yocto build from a clean build tree in around 1.5 hours.  [The cost](https://cloud.google.com/compute/all-pricing#compute-optimized_machine_types) (only when running) of this machine is around $0.42 cents per hour.  For a lower cost machine with longer build times, you can consider the `c2-standard-4` type instead.  Build machines larger than `c2-standard-8` aren't currently allowed with free google cloud credits.
+
+# Adding Build Disk
+The OS disk will be too small to hold your Yocto/Buildroot build content.  Even if it were large enough there might be some benefits for keeping on another disk.  For instance, you can make your build disk a faster SSD type to speed up build times.
+
+To add a build disk, first create a disk named `build-cache` under Compute Engine->VM Instances->aesd-build-machine->Additional Disks->Add New Disk
+1. Use a size of 100GB at minimum.  
+3. Use a name `build-cache` (You can use any name, but you'll need to substitute into the formatting instructions below).
+2. Consider using SSD provisioned space for fastest Yocto build times.  Please note that this disk incurs costs (against your vouchers or free initial cloud credit) of around $20 per month even when not in use, see [Disk image pricing](https://cloud.google.com/compute/disks-image-pricing).  You can use slower "Standard provisioned space" of only $4 per month if you want to conserve your cloud credit.
+
+# Installing and using the gcloud command line utility
+
+Use the instructions at [this link](https://cloud.google.com/sdk/docs/install) to install the gcloud utility, which is very useful for controlling your virtual machine over the command line.  
+Initialize your gcloud environment using
+```
+gcloud init
+```
+from the command line.
+
+You can then start your virtual machine with:
+```
+gcloud compute instances start aesd-build-machine
+```
+and login via SSH using
+```
+gcloud compute ssh aesd-build-machine
+```
+
+You can stop your machine using
+```
+gcloud compute instances stop aesd-build-machine
+```
+
+Instead of or in addition to using the instructions here, you can start or stop your virtual machine from the Compute Engine->VM Instances section.
+
+# Partitioning and formatting your build disk
+Once you've started and logged into your instance via SSH, you can use these commadns to partition and format your build cache disk, substituting your disk name for the DISK_NAME argument below if you used a name other than `build-cache`.  These instructions will:
+ * Partition and format your disk with a single EXT4 partition
+ * Create a mountpoint at `/mnt/build-cache` where your disk will be mounted
+ * Add an entry in your [fstab](https://man7.org/linux/man-pages/man5/fstab.5.html) file to automatically mount at boot time
+ * Mount to `/mnt/build-cache`
+
+```
+export DISK_NAME=build-cache
+sudo sgdisk -p /dev/disk/by-id/google-${DISK_NAME}
+sudo mkfs.ext4 /dev/disk/by-id/google-${DISK_NAME}-part1
+sudo mkdir -p /mnt/build-cache
+sudo chmod 777 /mnt/build-cache
+echo "/dev/disk/by-id/google-${DISK_NAME}-part1 /mnt/build-cache ext4 defaults 0 1” | sudo tee -a /etc/fstab
+mount /mnt/build-cache
+```
+
+You can now clone your git repository for buildroot/yocto into your `/mnt/build-cache` directory to perform builds from this location and use this storage space for your Yocto and Buildroot Builds
+
+# Using as test runner
+
+You can configure this system to be self hosted a test runner using the same instructions you use on your build machine, and use this as an alternative to running your Github Actions runner.
+
+
+# Conserving Cloud Spend Tips
+
+* Be sure to shut off your instance when not in use, using the instructions above or the cloud console.
+* If you don't plan to use your build cache disk for a significant amount of time (especially if you are using SSD) consider deleting it and recreating using the instructions above.  *Make sure any modified content has been pushed to your github repository before deleting*
