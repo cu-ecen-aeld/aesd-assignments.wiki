@@ -48,7 +48,7 @@ gcloud compute instances stop aesd-build-machine
 Instead of or in addition to using the instructions here, you can start or stop your virtual machine from the Compute Engine->VM Instances section.
 
 # Partitioning and formatting your build disk
-Once you've started and logged into your instance via SSH, you can use these commadns to partition and format your build cache disk, substituting your disk name for the DISK_NAME argument below if you used a name other than `build-cache`.  These instructions will:
+Once you've started and logged into your instance via SSH, you can use these commands to partition and format your build cache disk, substituting your disk name for the DISK_NAME argument below if you used a name other than `build-cache`.  These instructions will:
  * Partition and format your disk with a single EXT4 partition
  * Create a mountpoint at `/mnt/build-cache` where your disk will be mounted
  * Add an entry in your [fstab](https://man7.org/linux/man-pages/man5/fstab.5.html) file to automatically mount at boot time
