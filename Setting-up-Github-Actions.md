@@ -40,5 +40,5 @@ ssh-agent
 ```
 to start the SSH agent in your terminal window.
 * Then use `ssh-add <path to keyfile>` to add the same key you added to your github secret.
-Finally, attempt to clone your repository using the SSH URL found in your target github repository.
-If this works, your key should also work with github actions, provided you have included the full content of your private key file in the definition of the `SSH_PRIVATE_KEY` variable.
+* Finally, attempt to clone your repository using the SSH URL found in your target github repository.
+* If this works, your key should also work with github actions, provided you have included the full content of your private key file in the definition of the `SSH_PRIVATE_KEY` variable.
