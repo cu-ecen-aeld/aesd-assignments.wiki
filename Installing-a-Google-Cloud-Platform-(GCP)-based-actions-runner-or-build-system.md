@@ -17,7 +17,7 @@ See the instructions at https://cloud.google.com/compute/docs/quickstart-linux w
 # Adding Build Disk
 The OS disk will be too small to hold your Yocto/Buildroot build content.  Even if it were large enough there might be some benefits for keeping on another disk.  For instance, you can make your build disk a faster SSD type to speed up build times.
 
-To add a build disk, first create a disk named `build-cache` under Compute Engine->VM Instances->aesd-build-machine->Additional Disks->Add New Disk
+To add a build disk, first create a disk named `build-cache` under Compute Engine->VM Instances->aesd-build-machine->Edit->Additional Disks->Add New Disk
 1. Use a size of 100GB at minimum.  
 3. Use a name `build-cache` (You can use any name, but you'll need to substitute into the formatting instructions below).
 2. Consider using SSD provisioned space for fastest Yocto build times.  Please note that this disk incurs costs (against your vouchers or free initial cloud credit) of around $20 per month even when not in use, see [Disk image pricing](https://cloud.google.com/compute/disks-image-pricing).  You can use slower "Standard provisioned space" of only $4 per month if you want to conserve your cloud credit.
