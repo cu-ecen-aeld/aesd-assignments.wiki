@@ -61,7 +61,7 @@ sudo mkfs.ext4 /dev/disk/by-id/google-${DISK_NAME}-part1
 sudo mkdir -p /mnt/build-cache
 sudo chmod 777 /mnt/build-cache
 echo "/dev/disk/by-id/google-${DISK_NAME}-part1 /mnt/build-cache ext4 defaults 0 1" | sudo tee -a /etc/fstab
-mount /mnt/build-cache
+sudo mount /mnt/build-cache
 ```
 
 You can now clone your git repository for buildroot/yocto into your `/mnt/build-cache` directory to perform builds from this location and use this storage space for your Yocto and Buildroot Builds
