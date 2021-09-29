@@ -60,7 +60,7 @@ sudo sgdisk -n 1:0:-1 /dev/disk/by-id/google-${DISK_NAME}
 sudo mkfs.ext4 /dev/disk/by-id/google-${DISK_NAME}-part1
 sudo mkdir -p /mnt/build-cache
 sudo chmod 777 /mnt/build-cache
-echo "/dev/disk/by-id/google-${DISK_NAME}-part1 /mnt/build-cache ext4 defaults 0 1” | sudo tee -a /etc/fstab
+echo "/dev/disk/by-id/google-${DISK_NAME}-part1 /mnt/build-cache ext4 defaults 0 1" | sudo tee -a /etc/fstab
 mount /mnt/build-cache
 ```
 
