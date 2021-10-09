@@ -29,6 +29,8 @@ Do the syslog/printf messages from your program help explain the issue you are e
 
 Do you have time to code review 20 other student's assignments?  Probably not, and they probably don't have time for this either.  It's a lot to ask for someone to do a general review of your entire code for any issues, and it can often create more problems than it solves as someone who is less familiar with your design tries to make suggestions about things which may not actually be related to the issues you are experiencing.  Focus on specific problems when you ask for help.  Do work to troubleshoot before asking for help and make sure your post illustrates the work you've done!
 
+If you are in the on campus course I will code review your assignment after submission.  I'm not able to offer a code review every student's assignment before submission as well, however I will definitely respond to posts asking for help using the guidelines here.
+
 ## Start new threads for new issues
 
 If you solve one issue and then find another issue, please start a new thread for the new issue.  This is more likely to get people engaged and makes content easier to find.  It's also helpful and appreciated to take the time to close out your thread with a post about the solution!
