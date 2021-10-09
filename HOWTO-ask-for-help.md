@@ -1,15 +1,19 @@
 This page outlines some strategies you can use when asking for help from others, either in course chat forums or, in the case of the on-campus version of this course, in the course slack channel.
 
+These strategies are not specific or only useful in this course.  I have used all of these strategies throughout my career and still use them!  Quite often I've noticed that in the process of putting together a well formed and researched post for a mailing list or slack thread I am able to solve my own problem before I need to post!
+
 # General Strategies
 
 ## Share enough detail
 
-Remember what you knew about your code before you started writing it and realize the person you are approaching for help knows only that much.  You need some detail about the exact problem you are experiencing.  Some helpful things to include:
+Remember what you knew about your code and design before you started writing it (probably not much) and realize the person you are approaching for help knows only that much.  You need some detail about the exact problem you are experiencing.  Some helpful things to include:
 
 1. Log messages from automated test.
 2. Log messages from prints or syslog.
 3. Links to specific lines of code corresponding to prints or syslog messages which explain the problem.
 4. References to specific text in the assignment document when questioning assignment requirements.
+
+Re-read your post just before submitting from the mindset of someone who isn't familiar with your code.  Did you include enough detail to expect they will be able to help?
 
 ## Use Links and Embedded Text instead of Screenshots
 
