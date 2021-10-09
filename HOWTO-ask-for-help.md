@@ -11,9 +11,11 @@ Remember what you knew about your code before you started writing it and realize
 3. Links to specific lines of code corresponding to prints or syslog messages which explain the problem.
 4. References to specific text in the assignment document when questioning assignment requirements.
 
-## Use Links
+## Use Links and Embedded Text instead of Screenshots
 
 Try to make it as easy as possible for people to see and weigh in on your issue.  Github provides a great mechanism for this as it allows [linking to specific lines in your code](https://stackoverflow.com/questions/23821235/how-to-link-to-specific-line-number-on-github).  You can use the same strategy to link to specific lines in your github actions log file which describes the error you are seeing.
+
+Favor links and embedded or text copied and pasted with markdown code blocks instead of screenshots.  Screenshots aren't as searchable.  It's also not possible to easily quote or highlight specific portions of a screenshot.
 
 ## Use Logging
 
