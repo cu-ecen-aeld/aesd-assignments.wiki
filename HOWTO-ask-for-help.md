@@ -1,6 +1,6 @@
 This page outlines some strategies you can use when asking for help from others, either in course chat forums or, in the case of the on-campus version of this course, in the course slack channel.
 
-These strategies are not specific or only useful in this course.  I have used all of these strategies throughout my career and still use them!  Quite often I've noticed that in the process of putting together a well formed and researched post for a mailing list or slack thread I am able to solve my own problem before I need to post!
+These strategies are not specific to or only useful in this course.  I have used all of these strategies throughout my career and still use them!  Quite often I've noticed that in the process of putting together a well formed and researched post for a mailing list or slack thread I am able to solve my own problem before I need to post!
 
 # General Strategies
 
