@@ -39,6 +39,10 @@ If you solve one issue and then find another issue, please start a new thread fo
 
 This increases visibility and allows multiple people to help you.  Please don't post in private channels for the on-campus course.  My respose will be to re-post in assignment channels, which will only delay the time I can respond to your question.
 
+# I'm Embarrassed/Afraid to Ask For Help in a Group Channel!
+
+Students have often messaged me about this in the past as reasons they don't ask for help.  My best advice to them is this: Work hard to get over this fear as soon as possible!  Everyone makes mistakes and everyone needs to ask questions.  In my experience the vast majority of people are very willing to help someone who has genuinely put effort into their question using the strategies outlined here.  Nobody with any experience in this industry will think less of you for asking a well thought out question on a public forum.  The willingness and ability to ask good questions is actually one of the main attributes I look for when hiring Engineers for my team.
+
 # Examples
 
 Here are some examples you can use when asking for help which combines some of the suggestions above.  There is no need to copy any of this content into your post, it merely illustrates how you can combine some of the suggestions above to increase your chances of getting quick and useful responses.
