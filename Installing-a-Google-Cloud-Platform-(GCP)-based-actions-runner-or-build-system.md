@@ -75,3 +75,7 @@ You can configure this system to be self hosted a test runner using the same ins
 
 * Be sure to shut off your instance when not in use, using the instructions above or the cloud console.
 * If you don't plan to use your build cache disk for a significant amount of time (especially if you are using SSD) consider deleting it and recreating using the instructions above.  *Make sure any modified content has been pushed to your github repository before deleting*
+
+# Troubleshooting
+
+* When following links to cloud console using your CU account, you might see messages like "We are sorry, but you do not have access to Google Developers".  Attempt to access through https://console.cloud.google.com/ instead.
