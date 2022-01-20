@@ -11,6 +11,8 @@ Setup automated testing for your assignment repository following the instruction
 
 To re-use a previously configured runner from a previous assignment you can remove it first using https://docs.github.com/en/actions/hosting-your-own-runners/removing-self-hosted-runners.
 
+Then re-follow the instructions at https://docs.github.com/en/actions/hosting-your-own-runners/adding-self-hosted-runners to add to your next assignment repository.
+
 # Using an SSH key with your runner
 
 Assignments which use buildroot or yocto (assignments 4 and later) require a github secret to access your assignment 3 and earlier repository.  This configuration must be set on *each repository containing buildroot or yocto source*.  In other words, you must set this secret in the repository you use with bouldroot or yocto build scripts.
