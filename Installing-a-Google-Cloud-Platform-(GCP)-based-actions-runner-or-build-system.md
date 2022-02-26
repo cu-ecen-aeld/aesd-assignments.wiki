@@ -57,6 +57,7 @@ Once you've started and logged into your instance via SSH, you can use these com
 ```
 export DISK_NAME=build-cache
 sudo sgdisk -n 1:0:-1 /dev/disk/by-id/google-${DISK_NAME}
+partprobe
 sudo mkfs.ext4 /dev/disk/by-id/google-${DISK_NAME}-part1
 sudo mkdir -p /mnt/build-cache
 sudo chmod 777 /mnt/build-cache
