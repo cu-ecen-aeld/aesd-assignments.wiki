@@ -1,6 +1,6 @@
-Oracle VirtualBox + Ubuntu 20.04
+Virtualbox is one option (in addition to a dedicated linux PC) for completion of coursework and assignments.  This page walks you through the setup of a VirtualBox Ubuntu instance.
 
-## Steps to bring up VirtualBox with Ubuntu 20.04.2 
+# Steps to bring up VirtualBox with Ubuntu 20.04.2 
 1. Download Oracle VirtualBox for your host PC. [Link](https://www.virtualbox.org/wiki/Downloads)
 2. Download Ubuntu 20.04. Any subversion of Ubuntu 20.04 will work, prefer one with long term support(LTS). [Link](https://ubuntu.com/download/desktop)
 3. Install VirtualBox as per steps indicated in its installer.
