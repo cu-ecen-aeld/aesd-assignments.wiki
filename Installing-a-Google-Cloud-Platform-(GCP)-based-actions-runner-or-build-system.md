@@ -10,15 +10,14 @@ Assuming you use [Google Compute Engine](https://cloud.google.com/compute), foll
 
 See the instructions at https://cloud.google.com/compute/docs/quickstart-linux with the following modifications or additional instructions:
 1. Select the version of Ubuntu referenced in the assignment 1 setup documentation
-2. Allow HTTPS and HTTP traffic in the "Firewall" section.
-3. Select a name like "aesd-build-machine" (doesn't matter what you use, but I'll reference this in further instructions)
-4. For "Machine type" I suggest `c2-standard-8`, with 8 virtual CPUs and 32GB of Memory. When combined with an SSD build disk (see next section) this machine can perform a typical yocto build from a clean build tree in around 1.5 hours.  [The cost](https://cloud.google.com/compute/all-pricing#compute-optimized_machine_types) (only when running) of this machine is around $0.42 cents per hour.  For a lower cost machine with longer build times, you can consider the `c2-standard-4` type instead.  Build machines larger than `c2-standard-8` aren't currently allowed with free google cloud credits.
+2. Select an instance name like `aesd-build-machine` (it doesn't matter what you use, but I'll reference this in further instructions)
+3. For `Machine type` I suggest `c2-standard-8` on the "Compute-Optimized" tab, with 8 virtual CPUs and 32GB of Memory. When combined with an SSD build disk (see next section) this machine can perform a typical yocto build from a clean build tree in around 1.5 hours.  [The cost](https://cloud.google.com/compute/all-pricing#compute-optimized_machine_types) (only when running) of this machine is around $0.42 cents per hour.  For a lower cost machine with longer build times, you can consider the `c2-standard-4` type instead.  Build machines larger than `c2-standard-8` aren't currently allowed with free google cloud credits.
 
 # Adding Build Disk
 The OS disk will be too small to hold your Yocto/Buildroot build content.  Even if it were large enough there might be some benefits for keeping on another disk.  For instance, you can make your build disk a faster SSD type to speed up build times.
 
 To add a build disk, first create a disk named `build-cache` under Compute Engine->VM Instances->aesd-build-machine->Edit->Additional Disks->Add New Disk
-1. Use a size of 100GB at minimum.  
+1. Use a size of 150GB at minimum.  If you want to do development on this machine in addition to running tests you might want to bump up to 250 or 300 GB.  
 3. Use a name `build-cache` (You can use any name, but you'll need to substitute into the formatting instructions below).
 2. Consider using SSD provisioned space for fastest Yocto build times.  Please note that this disk incurs costs (against your vouchers or free initial cloud credit) of around $20 per month even when not in use, see [Disk image pricing](https://cloud.google.com/compute/disks-image-pricing).  You can use slower "Standard provisioned space" of only $4 per month if you want to conserve your cloud credit.
 
@@ -54,22 +53,26 @@ Once you've started and logged into your instance via SSH, you can use these com
  * Add an entry in your [fstab](https://man7.org/linux/man-pages/man5/fstab.5.html) file to automatically mount at boot time
  * Mount to `/mnt/build-cache`
 
+First create the partition and ask the kernel to probe it:
 ```
 export DISK_NAME=build-cache
 sudo sgdisk -n 1:0:-1 /dev/disk/by-id/google-${DISK_NAME}
-partprobe
+sudo partprobe
+```
+Next, format it, add to fstab so it will auto-mount on boot, and mount it
+```
 sudo mkfs.ext4 /dev/disk/by-id/google-${DISK_NAME}-part1
 sudo mkdir -p /mnt/build-cache
 sudo chmod 777 /mnt/build-cache
 echo "/dev/disk/by-id/google-${DISK_NAME}-part1 /mnt/build-cache ext4 defaults 0 1" | sudo tee -a /etc/fstab
 sudo mount /mnt/build-cache
-```
+``
 
 You can now clone your git repository for buildroot/yocto into your `/mnt/build-cache` directory to perform builds from this location and use this storage space for your Yocto and Buildroot Builds
 
 # Using as test runner
 
-You can configure this system to be self hosted a test runner using the same instructions you use on your build machine, and use this as an alternative to running your Github Actions runner.
+You can configure this system to be self hosted a test runner using the [same instructions](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Setting-up-Github-Actions) you use on your build machine, and use this as an alternative to running your Github Actions runner.
 
 
 # Conserving Cloud Spend Tips
