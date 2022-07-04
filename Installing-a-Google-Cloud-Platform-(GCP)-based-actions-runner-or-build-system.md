@@ -74,12 +74,43 @@ You can now clone your git repository for buildroot/yocto into your `/mnt/build-
 
 You can configure this system to be self hosted a test runner using the [same instructions](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Setting-up-Github-Actions) you use on your build machine, and use this as an alternative to running your Github Actions runner.
 
-
-# Conserving Cloud Spend Tips
+## Conserving Cloud Spend Tips
 
 * Be sure to shut off your instance when not in use, using the instructions above or the cloud console.
 * If you don't plan to use your build cache disk for a significant amount of time (especially if you are using SSD) consider deleting it and recreating using the instructions above.  *Make sure any modified content has been pushed to your github repository before deleting*
+* Consider configuring your test runner to shut down after completing a test (see section below).
 
-# Troubleshooting
+## Configuring Test Runner to Shut Down Automatically
+To allow your test runner to automatically shut down after completing a test (and therefore save budget on cloud spend) you may optionally follow the instructions below on your cloud instance:
+1. Add a new script in your actions-runner directory at the same level as your run.sh script `run-then-shutdown.sh`:
+```
+#!/bin/bash
+pushd $(dirname $0)
+./run.sh --once
+echo shutting down server after run completion
+sudo shutdown -h 1
+```
+Make the script executable using `chmod a+x run-then-shutdown.sh`
+
+This script will:
+ * Change to the current directory
+ * Run the ./run.sh actions runner script with a `--once` parameter to exit after the actions run completes
+ * Shutdown the server 1 minute after run completes
+
+2. Use `visudo` to edit the sudoers command and add this line to the bottom of the file:
+```
+%sudo   ALL=(root) NOPASSWD: /sbin/shutdown
+```
+This allows your account to execute sudo commands on `/sbin/shutdown` without a password.
+
+3. Modify your crontab to add an action on boot of the machine, using `crontab -e`
+* Add this line to the file:
+```
+@reboot /full/path/to/your/run-then-shutdown.sh
+```
+replacing `/full/path/to/your` with the path to your `run-then-shutdown.sh` script created above.
+
+
+## Troubleshooting
 
 * When following links to cloud console using your CU account, you might see messages like "We are sorry, but you do not have access to Google Developers".  Attempt to access through https://console.cloud.google.com/ instead.
