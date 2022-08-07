@@ -86,7 +86,7 @@ To allow your test runner to automatically shut down after completing a test (an
 ```
 #!/bin/bash
 pushd $(dirname $0)
-./run.sh --ephemeral
+./run.sh --once
 echo shutting down server after run completion
 sudo shutdown -h 1
 ```
@@ -94,7 +94,7 @@ Make the script executable using `chmod a+x run-then-shutdown.sh`
 
 This script will:
  * Change to the current directory
- * Run the ./run.sh actions runner script with a `--ephemeral` parameter to exit after the actions run completes
+ * Run the ./run.sh actions runner script with a `--once` parameter to exit after the actions run completes
  * Shutdown the server 1 minute after run completes
 
 2. Use `visudo` to edit the sudoers command and add this line to the bottom of the file:
