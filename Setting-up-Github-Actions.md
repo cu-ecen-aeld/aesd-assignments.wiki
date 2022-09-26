@@ -7,7 +7,7 @@ Setup automated testing for your assignment repository following the instruction
    * You must also configure Docker to run as a non-root user on your machine.  See the [Post install steps for Linux](https://docs.docker.com/engine/install/linux-postinstall/) for instructions.  Either reboot your machine, restart the command prompt associated with your runner, or run the `newgrp` command referenced in the instructions to apply group permissions.
    * Alternatively you can run this script to perform the above step [docker_install.sh](https://gist.github.com/lnxblog/1c17c56c9ca1039f50375957f3341823)
 3. See instructions in the [Setting up your host](https://github.com/cu-ecen-aeld/assignment-autotest/blob/master/README.md#setting-up-your-host) section of the assignment autotest repository to setup your host to run your tests outside self hosted runners.
-   * Your runner should installed to a directory outside your repository, and you should not add any files associated with your self hosted runner setup to your assignment github repository.
+   * Your runner should installed to a directory outside your repository, and you should not add any files associated with your self hosted runner setup to your assignment git repository.
 
 
 # Re-using a previously configured runner
