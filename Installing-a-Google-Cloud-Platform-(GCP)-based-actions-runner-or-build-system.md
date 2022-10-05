@@ -4,7 +4,12 @@ If your host machine isn't powerful enough for builds (especially Yocto builds) 
 
 This document assumes you are using [Google Compute Engine](https://cloud.google.com/compute) to setup your Virtual machine.  You could use other hosting services like AWS Compute instaead as well, however Google Cloud has graciously sponsored free credits for students for this course (AWS has not).  
 
-Assuming you use [Google Compute Engine](https://cloud.google.com/compute), follow instructions there to create an account on Google Cloud.  If you haven't created an account yet, you should get $300 in free cloud credit when creating, which should be plenty to complete the course.  If you are an on-campus student in the ECEN-5713 course and you run out of cloud credit please email Dan and the Student Assistants for a limited amount of $50 vouchers usable for cloud credit.
+Assuming you use [Google Compute Engine](https://cloud.google.com/compute), follow instructions there to create an account on Google Cloud.  If you haven't created an account yet, you should get $300 in free cloud credit when creating, which should be plenty to complete the course.  When you first create your account you should see a screen like this:
+![signup-free-credits](https://user-images.githubusercontent.com/227565/194090941-b7af3412-c17b-4e83-90f8-16d26c0cda1a.png)
+and on the next page, which asks you for a credit card, you should see a statement mentioning you won't be charged unless you upgrade from the free trial credits
+![free-trial-no-charge](https://user-images.githubusercontent.com/227565/194091102-4183bd9e-9c27-41d3-a4c2-95065f2aa761.png)
+
+If you are an on-campus student in the ECEN-5713 course and you run out of free cloud credit please email Dan and the Student Assistants for a limited amount of $50 vouchers usable for cloud credit.
 
 # Creating Virtual Machine in Google Compute
 
