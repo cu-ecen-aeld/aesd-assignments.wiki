@@ -18,7 +18,7 @@ If you are an on-campus student in the ECEN-5713 course and you run out of free 
 # Creating Virtual Machine in Google Compute
 
 See the instructions at https://cloud.google.com/compute/docs/quickstart-linux with the following modifications or additional instructions:
-1. Select the version of Ubuntu referenced in the assignment 1 setup documentation
+1. Select the version of Ubuntu referenced in the assignment 1 setup documentation and x86 host type.
 2. Select an instance name like `aesd-build-machine` (it doesn't matter what you use, but I'll reference this in further instructions)
 3. For `Machine type` I suggest `c2-standard-8` on the "Compute-Optimized" tab, with 8 virtual CPUs and 32GB of Memory. When combined with an SSD build disk (see next section) this machine can perform a typical yocto build from a clean build tree in around 1.5 hours.  [The cost](https://cloud.google.com/compute/all-pricing#compute-optimized_machine_types) (only when running) of this machine is around $0.42 cents per hour.  For a lower cost machine with longer build times, you can consider the `c2-standard-4` type instead.  Build machines larger than `c2-standard-8` aren't currently allowed with free google cloud credits.
 
