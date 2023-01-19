@@ -2,7 +2,7 @@
 
 Setup automated testing for your assignment repository following the instructions at https://docs.github.com/en/actions/hosting-your-own-runners/adding-self-hosted-runners.
 
-1. You must use a Linux based runner for the assignments.
+1. You must use a Linux (x86_64) based runner for the assignments.
 2. You must also ensure your runner machine has docker installed.  See install instructions [here](https://docs.docker.com/engine/install/ubuntu/) for Ubuntu.
    * You must also configure Docker to run as a non-root user on your machine.  See the [Post install steps for Linux](https://docs.docker.com/engine/install/linux-postinstall/) for instructions.  Either reboot your machine, restart the command prompt associated with your runner, or run the `newgrp` command referenced in the instructions to apply group permissions.
    * Alternatively you can run this script to perform the above step [docker_install.sh](https://gist.github.com/lnxblog/1c17c56c9ca1039f50375957f3341823)
