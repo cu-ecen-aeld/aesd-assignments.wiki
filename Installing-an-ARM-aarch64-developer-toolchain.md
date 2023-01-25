@@ -12,4 +12,4 @@ This page discusses how to install an ARM prebuilt cross compile toolchain on Li
 ```
 export PATH=$PATH:/path/to/install/gcc-arm-10.2-2020.11-x86_64-aarch64-none-linux-gnu/bin
 ```
-Where `/path/to/install` is the location where you extracted the zip file
+Where `/path/to/install` is the location where you extracted the zip file.  This can be anywhere on the root filesystem (but should not be checked into revision control).  You may want to use your home directory and an `arm-cross-compiler` subdirectory.
