@@ -2,7 +2,7 @@ Virtualbox is one option (in addition to a dedicated linux PC) for completion of
 
 # Steps to bring up VirtualBox with Ubuntu 20.04.2 
 1. Download Oracle VirtualBox for your host PC. [Link](https://www.virtualbox.org/wiki/Downloads)
-2. Download Ubuntu 20.04. Any subversion of Ubuntu 20.04 will work, prefer one with long term support(LTS). [Link](https://ubuntu.com/download/desktop)
+2. Download Ubuntu 20.04. Please be sure to use Ubuntu 20.04, Ubuntu 22.04 is not yet supported. Any subversion of Ubuntu 20.04 will work, provided it targets x64 targets.  ARM architecture hosts are not supported.  Prefer one with long term support(LTS). [Link](https://ubuntu.com/download/desktop)
 3. Install VirtualBox as per steps indicated in its installer.
 4. Create New machine in Virtual Box, name “Ubuntu 20
 ![name and os](https://user-images.githubusercontent.com/227565/175786513-743454c1-ef29-496e-9a10-f5f4cd1407d5.png)
