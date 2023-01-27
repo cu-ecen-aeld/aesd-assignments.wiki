@@ -10,7 +10,7 @@ Virtualbox is one option (in addition to a dedicated linux PC) for completion of
 ![image](https://user-images.githubusercontent.com/43494309/215218492-d4f5e540-10ae-4cdb-90a0-6c2e0d6e8652.png)
 6. Allocate at least 4 GB of RAM and 4 CPUs to your machine. The higher the better. NOTE: You can modify this later.
 ![image](https://user-images.githubusercontent.com/43494309/215218830-743a05f2-b034-48d1-aa64-59cc48e5cead.png)
-7. Create a virtual hard disk with at least 100 GB of space. Again, the higher the better.
+7. Create a virtual hard disk with at least 100 GB of space. Again, the higher the better.  This setting is difficult to modify later.
 ![image](https://user-images.githubusercontent.com/43494309/215219374-911f77a6-d5af-4c1a-8cc6-7e7193eb362e.png)
 8. Verify that the settings that you have selected reflect on the summary page. 
 ![image](https://user-images.githubusercontent.com/43494309/215219804-759eb909-0a13-4fbf-9585-806ed325fbb5.png)
