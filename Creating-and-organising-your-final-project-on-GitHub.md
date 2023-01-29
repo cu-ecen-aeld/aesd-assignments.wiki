@@ -52,10 +52,10 @@ i. Create other tasks of the steps described earlier. \
 j. Click on the arrow icon next to "Project-Schedule" and select "group" \
 ![image](https://user-images.githubusercontent.com/43494309/215359291-a00fd5f1-b77c-4a07-b5da-f67ae44aaed8.png)
 
-k. Select "Sprint" from the drop down menu \ 
+k. Select "Sprint" from the drop down menu  
 ![image](https://user-images.githubusercontent.com/43494309/215359352-9e08bf39-e2a8-46d6-afa5-e39e8b0e0da3.png)
 
-l.Your project should now be grouped by sprint numbers as shown below \ 
+l.Your project should now be grouped by sprint numbers as shown below 
 ![image](https://user-images.githubusercontent.com/43494309/215359407-fb33d6b0-ecd7-456d-bb50-5de8bba857a4.png)
 
 
