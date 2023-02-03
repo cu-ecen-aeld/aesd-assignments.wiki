@@ -55,7 +55,9 @@ j. Click on the arrow icon next to "Project-Schedule" and select "group" \
 k. Select "Sprint" from the drop down menu  
 ![image](https://user-images.githubusercontent.com/43494309/215359352-9e08bf39-e2a8-46d6-afa5-e39e8b0e0da3.png)
 
-l.Your project should now be grouped by sprint numbers as shown below 
+l.Your project should now be grouped by sprint numbers as shown below.  Copy the URL to the page when
+in this format and include it in a link on your project overview page.
+
 ![image](https://user-images.githubusercontent.com/43494309/215359407-fb33d6b0-ecd7-456d-bb50-5de8bba857a4.png)
 
 
