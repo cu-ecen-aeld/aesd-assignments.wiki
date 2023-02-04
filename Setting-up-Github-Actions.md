@@ -1,8 +1,8 @@
 # Overview
 
-This page details the requirements for setting up your build host to run Github Actions.  Github Actions may be run on your build host or another host setup as shown below.
+This page details the requirements for setting up your build host to run Github Actions.  Github Actions may be run on your Development Host or another host setup as shown below.
 
-For build host requirements, see [this page](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Setting-Up-Your-Development-Host).
+For Development Host requirements, see [this page](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Setting-Up-Your-Development-Host).
 
 # Initial setup
 
