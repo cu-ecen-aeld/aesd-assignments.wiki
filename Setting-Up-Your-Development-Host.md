@@ -9,3 +9,4 @@ The host machine you use for this course must be configured as follows:
  * Install `ruby` on your host. This is used to [run unity helper scripts](https://github.com/ThrowTheSwitch/Unity/blob/master/docs/UnityHelperScriptsGuide.md) used to generate test runner files.
  * Install `cmake` on your host.
 3. Any host you plan to use as an automated test runner must be configured as described on [this page](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Setting-up-Github-Actions).
+4. Later assignments will have other requirements for packages installed on your build host and may refer to other pages for a full list of required software.  You may also reference the packages installed on the docker container at https://github.com/cu-ecen-aeld/aesd-autotest-docker used for autotest.  Refer to the `RUN` commands in the file at https://github.com/cu-ecen-aeld/aesd-autotest-docker/blob/master/docker/Dockerfile for packages installed for specific assignments.
