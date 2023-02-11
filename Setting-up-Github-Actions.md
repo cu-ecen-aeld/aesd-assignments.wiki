@@ -28,7 +28,7 @@ Assignments which use buildroot or yocto (assignments 4 and later) require a git
 
 1. Generate an SSH key with with empty passphrase using [these instructions](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).  Tip: use a name like “aeld_id_rsa_nopassphrase” when creating.
 2. Add to your account using instructions [here](https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
-3. Copy the entire content of the private key file (including `-----BEGIN RSA PRIVATE KEY-----` and `-----END RSA PRIVATE KEY-----`) into a secret named `SSH_PRIVATE_KEY` using the instructions in [this link](https://docs.github.com/en/actions/reference/encrypted-secrets#creating-encrypted-secrets-for-a-repository)
+3. Copy the entire content of the private key file (including any headers/footers like `-----BEGIN RSA PRIVATE KEY-----` and `-----END RSA PRIVATE KEY-----`) into a secret named `SSH_PRIVATE_KEY` using the instructions in [this link](https://docs.github.com/en/actions/reference/encrypted-secrets#creating-encrypted-secrets-for-a-repository)
 
 # Github Runner Validation
 
