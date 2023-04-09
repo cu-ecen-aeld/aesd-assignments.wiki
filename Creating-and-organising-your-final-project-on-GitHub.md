@@ -1,4 +1,4 @@
-# 1. Creating a new project
+# 1. Creating a new repository in your personal account with Project
 a. Create a new repository in your personal account to hold the "Projects" portion of your final project.  See instructions at https://docs.github.com/en/get-started/quickstart/create-a-repo to create a repository  This will be a separate project from the one created using the final project link in the Resources tab in Coursera.  You will create within your personal account since this will allow you the permissions to create a Project.  You will only use this repository to host the "Projects" tab.  Name your project `final-project-<your username>`.  Ensure you use "Public" permissions to support code reviews.
 ![image](https://user-images.githubusercontent.com/227565/230756949-f3651ed8-9585-47ce-a2b7-5680792ae31d.png)
 
