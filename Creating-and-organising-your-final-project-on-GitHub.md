@@ -1,6 +1,6 @@
 # 1. Creating a new project
-a. Head to your final project repository on GitHub and click on the "Projects" tab \
-![image](https://user-images.githubusercontent.com/43494309/215356823-4aa618ed-29ef-44bd-a726-946178e01b03.png)
+a. Create a new repository in your personal account to hold the "Projects" portion of your final project.  This will be a separate project from the one created using the final project link in the Resources tab in Coursera.  You will create within your personal account since this will allow you the permissions to create a Project.  You will only use this repository to host the "Projects" tab.  Name your project "final-project-<your username>".  Ensure you use "Public" permissions to support code reviews.
+![image](https://user-images.githubusercontent.com/227565/230756949-f3651ed8-9585-47ce-a2b7-5680792ae31d.png)
 
 b. Click on "Link a Project" and then select "New Project" from the drop down \ 
 ![image](https://user-images.githubusercontent.com/43494309/215356895-650e3815-1c69-4bce-80cc-331d1a2466fd.png)
