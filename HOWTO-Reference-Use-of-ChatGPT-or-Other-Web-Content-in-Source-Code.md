@@ -8,7 +8,7 @@ This [function/code block] was [partially/fully] generated using ChatGPT at http
 
 # Other Websites
 
-``
+```
 This [function/code block] was based on content at [ insert link ] with modifications [ description of modifications, if any ].
 ```
 
