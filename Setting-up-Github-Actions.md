@@ -22,6 +22,8 @@ To re-use a previously configured runner from a previous assignment you can remo
 
 Then re-follow the instructions at https://docs.github.com/en/actions/hosting-your-own-runners/adding-self-hosted-runners to add to your next assignment repository.
 
+Please note that buildroot actions runners do not perform clean builds.  Therefore, if you reuse an actions runner buildroot directory but change configuration to add packages, you'll need to manually clean, install config changes, or just restart with an empty actions runner directory to pick up the changes.
+
 # Using an SSH key with your runner
 
 Assignments which use buildroot or yocto (assignments 4 and later) require a github secret to access your assignment 3 and earlier repository.  This configuration must be set on *each repository containing buildroot or yocto source*.  In other words, you must set this secret in the repository you use with buildroot or yocto build scripts.
