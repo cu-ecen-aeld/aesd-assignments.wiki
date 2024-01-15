@@ -5,7 +5,7 @@ Virtualbox is one option (in addition to a dedicated linux PC) for completion of
 2. Download Ubuntu 20.04. Please be sure to use Ubuntu 20.04, Ubuntu 22.04 is not yet supported. Any subversion of Ubuntu 20.04 will work, provided it targets x64 targets.  ARM architecture hosts are not supported.  Prefer one with long term support(LTS). [Link](https://ubuntu.com/download/desktop)
 3. Install VirtualBox as per steps indicated in its installer.
 4. Create New machine in Virtual Box, name “Ubuntu"
-![image](https://user-images.githubusercontent.com/43494309/215218302-9e173613-fe2c-47bf-96eb-ec374b6e5c0d.png)
+![image](https://github.com/cu-ecen-aeld/aesd-assignments/assets/112534481/762a81e1-f38c-4ee9-921e-9cf9d0ebcf53)
 5. Setup Username and Password for the VM as preferred. 
 ![guest_additions](https://github.com/cu-ecen-aeld/aesd-assignments/assets/112534481/92cf1b21-3b48-4908-8f50-35ab463029ad)
 6. Allocate at least 4 GB of RAM and 4 CPUs to your machine. The higher the better. NOTE: You can modify this later.
