@@ -7,7 +7,7 @@ Virtualbox is one option (in addition to a dedicated linux PC) for completion of
 4. Create New machine in Virtual Box, name “Ubuntu"
 ![image](https://user-images.githubusercontent.com/43494309/215218302-9e173613-fe2c-47bf-96eb-ec374b6e5c0d.png)
 5. Setup Username and Password for the VM as preferred. 
-![image](https://user-images.githubusercontent.com/43494309/215218492-d4f5e540-10ae-4cdb-90a0-6c2e0d6e8652.png)
+![guest_additions](https://github.com/cu-ecen-aeld/aesd-assignments/assets/112534481/92cf1b21-3b48-4908-8f50-35ab463029ad)
 6. Allocate at least 4 GB of RAM and 4 CPUs to your machine. The higher the better. NOTE: You can modify this later.
 ![image](https://user-images.githubusercontent.com/43494309/215218830-743a05f2-b034-48d1-aa64-59cc48e5cead.png)
 7. Create a virtual hard disk with at least 100 GB of space, ideally 200GB or more. 200GB or more is strongly recommended. Again, the higher the better.  This setting is difficult to modify later.
