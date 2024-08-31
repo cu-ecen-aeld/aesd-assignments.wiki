@@ -1,6 +1,6 @@
 Virtualbox is one option (in addition to a dedicated linux PC) for completion of coursework and assignments.  This page walks you through the setup of a VirtualBox Ubuntu instance.
 
-# Steps to bring up VirtualBox with Ubuntu 20.04.2 
+# Steps to bring up VirtualBox with Ubuntu 22.04
 1. Download Oracle VirtualBox for your host PC. [Link](https://www.virtualbox.org/wiki/Downloads)
 2. Download Ubuntu 22.04. Any subversion of Ubuntu 22.04 will work, provided it targets x64 targets.  ARM architecture hosts are not supported.  Prefer one with long term support(LTS). [Link](https://releases.ubuntu.com/22.04/).  A transition from 20.04 to 22.04 is in progress as of the Fall 2024 semester, so either 20.04 or 22.04 will be supported through 2024.
 3. Install VirtualBox as per steps indicated in its installer.
