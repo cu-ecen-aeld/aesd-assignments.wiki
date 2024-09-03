@@ -64,4 +64,4 @@ If you see an issue which looks like this:
 ```
 The uid:gid for "your-path-here" is "0:0". The uid and gid must be non-zero. Please check to make sure the "volume" or "bind" specified using either "-v" or "--mount" to docker, exists and has a non-zero uid:gid.
 ```
-It's likely because you have docker desktop installed instead of the docker engine.  Refer to the instructions linked above to uninstall docker desktop and install docker engine.
+It's likely because you have docker desktop installed instead of the docker engine.  Refer to the instructions linked above to uninstall docker desktop and install docker engine.  See related discussion at https://github.com/cu-ecen-aeld/assignment-autotest/issues/34
