@@ -9,7 +9,7 @@ For Development Host requirements, see [this page](https://github.com/cu-ecen-ae
 Setup automated testing for your assignment repository following the instructions at https://docs.github.com/en/actions/hosting-your-own-runners/adding-self-hosted-runners.
 
 1. You must use a Linux (x86_64) based runner for the assignments.
-2. You must also ensure your runner machine has docker installed.  See install instructions [here](https://docs.docker.com/engine/install/ubuntu/) for Ubuntu.
+2. You must also ensure your runner machine has docker engine installed.  See install instructions [here](https://docs.docker.com/engine/install/ubuntu/) for Ubuntu.  *Make sure you install docker engine from the link above and not docker desktop as distributed by your Linux distribution.*
    * You must also configure Docker to run as a non-root user on your machine.  See the [Post install steps for Linux](https://docs.docker.com/engine/install/linux-postinstall/) for instructions.  Either reboot your machine, restart the command prompt associated with your runner, or run the `newgrp` command referenced in the instructions to apply group permissions.
    * Alternatively you can run this script to perform the above step [docker_install.sh](https://gist.github.com/dwalkes/2fe6016d492b92b8b8d1347bba4d17a7)
 3. See instructions in the [Setting up your host](https://github.com/cu-ecen-aeld/assignment-autotest/blob/master/README.md#setting-up-your-host) section of the assignment autotest repository to setup your host to run your tests outside self hosted runners.
@@ -58,3 +58,10 @@ to start the SSH agent in your terminal window.
 * Then use `ssh-add <path to keyfile>` to add the same key you added to your github secret.
 * Finally, attempt to clone your repository using the SSH URL found in your target github repository.
 * If this works, your key should also work with github actions, provided you have included the full content of your private key file in the definition of the `SSH_PRIVATE_KEY` variable.
+
+## Docker run issues
+If you see an issue which looks like this:
+```
+The uid:gid for "your-path-here" is "0:0". The uid and gid must be non-zero. Please check to make sure the "volume" or "bind" specified using either "-v" or "--mount" to docker, exists and has a non-zero uid:gid.
+```
+It's likely because you have docker desktop installed instead of the docker engine.  Refer to the instructions linked above to uninstall docker desktop and install docker engine.
