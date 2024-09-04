@@ -18,9 +18,9 @@ Setup automated testing for your assignment repository following the instruction
 
 # Re-using a previously configured runner
 
-To re-use a previously configured runner from a previous assignment you can remove it first using https://docs.github.com/en/actions/hosting-your-own-runners/removing-self-hosted-runners.
+To re-use a previously configured runner from a previous assignment you can remove it first from your previously completed assignment repository using https://docs.github.com/en/actions/hosting-your-own-runners/removing-self-hosted-runners.
 
-Then re-follow the instructions at https://docs.github.com/en/actions/hosting-your-own-runners/adding-self-hosted-runners to add to your next assignment repository.
+Then re-follow the instructions at https://docs.github.com/en/actions/hosting-your-own-runners/adding-self-hosted-runners to add to your next assignment repository.  You only need to perform the step which associates the runner with your new repository since you've already downloaded and extracted the runner itself.
 
 Please note that buildroot actions runners do not perform clean builds.  Therefore, if you reuse an actions runner buildroot directory but change configuration to add packages, you'll need to manually clean, install config changes, or just restart with an empty actions runner directory to pick up the changes.
 
