@@ -65,3 +65,11 @@ If you see an issue which looks like this:
 The uid:gid for "your-path-here" is "0:0". The uid and gid must be non-zero. Please check to make sure the "volume" or "bind" specified using either "-v" or "--mount" to docker, exists and has a non-zero uid:gid.
 ```
 It's likely because you have docker desktop installed instead of the docker engine.  Refer to the instructions linked above to uninstall docker desktop and install docker engine.  See related discussion at https://github.com/cu-ecen-aeld/assignment-autotest/issues/34
+
+## Failures only on actions runner
+
+If you are able to run local tests successfully but see failures when running with the autotest runner it's possible you have corrupted state on your actions runner.  This is especially true for assignments 3 and later.
+
+To ensure actions runner state is not the issue, you should deregister your actions runner, completely delete your actions runner directory, then re-register your actions runner.
+
+Alternatively, you may delete your `_work` directory under your actions runner to ensure it starts with an empty state for the next run.
