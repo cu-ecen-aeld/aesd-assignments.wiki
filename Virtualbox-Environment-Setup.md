@@ -8,7 +8,7 @@ Virtualbox is one option (in addition to a dedicated linux PC) for completion of
 ![image](https://github.com/cu-ecen-aeld/aesd-assignments/assets/112534481/762a81e1-f38c-4ee9-921e-9cf9d0ebcf53)
 5. Setup Username and Password for the VM as preferred. 
 ![guest_additions](https://github.com/cu-ecen-aeld/aesd-assignments/assets/112534481/92cf1b21-3b48-4908-8f50-35ab463029ad)
-6. Allocate at least 4 GB of RAM and 4 CPUs to your machine. The higher the better. NOTE: You can modify this later.
+6. Allocate at least 4 GB of RAM and 4 CPUs to your machine. More cores and RAM are generally better, however avoid assigning more than half of your total RAM/Cores to the VM to avoid performance issues.  Note that you can modify these values later.
 ![image](https://github.com/cu-ecen-aeld/aesd-assignments/assets/112534481/868c5cdb-20cd-4637-8b4e-97f5fdd2c4c7)
 7. Create a virtual hard disk with at least 100 GB of space, ideally 200GB or more. 200GB or more is strongly recommended. Again, the higher the better.  This setting is difficult to modify later.
 ![pre_size](https://github.com/cu-ecen-aeld/aesd-assignments/assets/112534481/06bc0b73-f99f-4453-bad3-0084743212a3)
