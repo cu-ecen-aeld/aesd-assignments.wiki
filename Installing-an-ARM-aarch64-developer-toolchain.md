@@ -12,7 +12,7 @@ Use these steps starting Fall 2024 if you are using Ubuntu 22.04 as your build m
 3. Follow the `Installation Instructions` section in the Release Notes page linked from the downloads page to extract the tar file.  Checking the MD5 is optional.
 4. To avoid the need to edit your path, add the path to your `~/.bashrc`, for instance:
 ```
-export PATH=$PATH:/path/to/install/garm-gnu-toolchain-13.3.rel1-x86_64-aarch64-none-linux-gnu/bin
+export PATH=$PATH:/path/to/install/arm-gnu-toolchain-13.3.rel1-x86_64-aarch64-none-linux-gnu/bin
 ```
 Where `/path/to/install` is the location where you extracted the zip file.  This can be anywhere on the root filesystem (but should not be checked into revision control).  You may want to use your home directory and an `arm-cross-compiler` subdirectory.
 
