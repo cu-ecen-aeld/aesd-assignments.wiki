@@ -43,4 +43,8 @@ Once a new repository is created,the ownership should be transferred to one of t
 4. Once clicked on `I understand, transfer this repository`, a new page will appear as below in which select `Student Assistants..` and select `Transfer`
 <img width="932" height="574" alt="image" src="https://github.com/user-attachments/assets/4f015109-fa69-46ef-abc7-b771d2087f9a" />
 
+5. Once done go to the repository again under `cu-ecen-aeld` and click on `Collaborators and teams`. Once done, Modify the role of the author as `admin` and save.
+<img width="1524" height="963" alt="image" src="https://github.com/user-attachments/assets/cd9e75e0-c349-49bb-ad1a-b482c13964f9" />
+
+
 
