@@ -22,3 +22,4 @@ An example of what your repository create page for assignment 1 should look like
 
 After creating, substitute any references to your assignment X repository in assignment documentation by using the one you've created yourself using these steps.
 
+Note: For On-campus students please follow additional steps here : https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Transfer-of-repository-ownership-to-TAs-Professor
