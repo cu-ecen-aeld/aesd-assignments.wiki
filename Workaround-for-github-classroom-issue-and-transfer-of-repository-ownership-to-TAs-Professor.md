@@ -1,3 +1,6 @@
+# Create a new repository
+Please follow this link first: https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Workaround-for-issues-with-github-classroom
+
 # Transfer of repository ownership to TAs/Professor
 Once a new repository is created,the ownership should be transferred to one of the TA's or Professor. Below are the steps
 
