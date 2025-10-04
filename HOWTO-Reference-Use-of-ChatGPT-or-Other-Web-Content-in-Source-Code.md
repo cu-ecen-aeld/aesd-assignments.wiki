@@ -3,7 +3,7 @@ When using Web content as a means for creating source code for this course, plea
 # Chat GPT or Similar
 
 ``` 
-This [function/file/code block] was [partially/fully] generated using ChatGPT at https://chat.openai.com/ Using the chat sessions at:
+This [function/file/code block] was [partially/fully] generated using ChatGPT using the chat sessions at:
 Link to first chat session:
 Link to next chat session:
 ```
