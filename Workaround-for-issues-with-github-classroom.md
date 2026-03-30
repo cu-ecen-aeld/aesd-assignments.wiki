@@ -6,6 +6,15 @@ You may notice when starting an assignment that the github classroom link used t
 
 If this happens you may also go through the steps to create the repository yourself in your own namespace.
 
+# Workaround
+
+Try the workaround at [https://github.com/orgs/community/discussions/171982?sort=new#discussioncomment-15610318](https://github.com/orgs/community/discussions/171982?sort=new#discussioncomment-15610318) first as this typically will resolve the problem.
+
+* Make sure you are signed in to github
+* Navigate to this page: https://github.com/settings/organizations
+* Accept the assignment from the organizations page
+
+
 # Manual Repository Creation Steps
 
 Follow the instructions in Github documentation [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) to create a new repository with the configuration outlined below.
