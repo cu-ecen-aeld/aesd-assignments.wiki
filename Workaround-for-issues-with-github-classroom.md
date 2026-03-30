@@ -17,7 +17,7 @@ Try the workaround at [https://github.com/orgs/community/discussions/171982?sort
 
 # Manual Repository Creation Steps
 
-Follow the instructions in Github documentation [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) to create a new repository with the configuration outlined below.
+If the workaround above does not resolve the issue, follow the instructions in Github documentation [here](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) to create a new repository with the configuration outlined below.
 1. For owner in step 4 you can select your own github name.
 2. For name of the respository in step 3, for consistency it's suggested to use `assignmentX-<yourhandle>` where `X` is the assignment number and `<yourhandle>` is your github handle.  You can optionally prefix with `aesd` if desired.
   * You can use any name, however to align with other assignment instructions using something of this format is desired.
